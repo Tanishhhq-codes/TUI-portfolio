@@ -1,0 +1,7 @@
+# SSH host keys (generated on first run, never commit)
+.ssh/
+ssh-keys/
+
+# Build output
+portfolio
+portfolio.exe
